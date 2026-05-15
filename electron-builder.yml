@@ -1,0 +1,22 @@
+appId: com.stockmonitor.desktop
+productName: 股票盯盘
+directories:
+  output: release
+  buildResources: resources
+files:
+  - dist/**/*.json
+  - dist/**/*.html
+  - dist/**/*.js
+  - dist/**/*.css
+  - resources/**/*
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  icon: resources/icon.ico
+  signAndEditExecutable: false
+portable:
+  artifactName: 股票盯盘-${version}.exe
+electronDownload:
+  mirror: https://npmmirror.com/mirrors/electron/

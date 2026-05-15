@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.db
+*.db-journal
+.claude/
+*.log
+.env
+.env.*
+release/
